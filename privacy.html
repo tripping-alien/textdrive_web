@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - TextDrive Hands-Free Driving Assistant</title>
+  <meta name="description"
+    content="Official Privacy Policy for TextDrive on Google Play: disclosures for SMS, Notification Listener, Contacts, Bluetooth, AdMob, and Firebase.">
+  <meta name="author" content="SmallTalk Apps">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://textdriveapp.onrender.com/privacy.html">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="TextDrive">
+  <meta property="og:title" content="Privacy Policy - TextDrive Hands-Free Driving Assistant">
+  <meta property="og:description"
+    content="Transparent privacy disclosures for TextDrive on Google Play covering on-device SMS/notification processing, Contacts, Bluetooth, AdMob, Firebase, GDPR, and CCPA.">
+  <meta property="og:url" content="https://textdriveapp.onrender.com/privacy.html">
+  <meta property="og:image" content="https://textdriveapp.onrender.com/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy Policy - TextDrive Hands-Free Driving Assistant">
+  <meta name="twitter:description"
+    content="Official Privacy Policy for TextDrive on Google Play: on-device SMS/notification processing, permissions, AdMob, and Firebase.">
+  <meta name="twitter:image" content="https://textdriveapp.onrender.com/og-preview.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy - TextDrive Hands-Free Driving Assistant",
+    "description": "Official Privacy Policy for TextDrive (com.smalltalkapps.textdrive) on Google Play.",
+    "url": "https://textdriveapp.onrender.com/privacy.html"
+  }
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" href="icon.png">
+
+  <style>
+    :root {
+      --bg-primary: #0b0f19;
+      --bg-secondary: #111827;
+      --bg-card: #1f2937;
+      --bg-card-hover: #263346;
+      --text-primary: #f9fafb;
+      --text-secondary: #9ca3af;
+      --text-muted: #6b7280;
+      --accent-cyan: #06b6d4;
+      --accent-cyan-hover: #0891b2;
+      --accent-emerald: #10b981;
+      --accent-emerald-light: #34d399;
+      --accent-purple: #8b5cf6;
+      --border-color: #374151;
+      --border-light: rgba(255, 255, 255, 0.08);
+      --header-bg: rgba(11, 15, 25, 0.85);
+      --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+      --tag-bg: rgba(6, 182, 212, 0.12);
+      --tag-text: #38bdf8;
+      --badge-green-bg: rgba(16, 185, 129, 0.15);
+      --badge-green-text: #10b981;
+      --code-bg: #1e293b;
+    }
+
+    [data-theme="light"] {
+      --bg-primary: #f8fafc;
+      --bg-secondary: #ffffff;
+      --bg-card: #ffffff;
+      --bg-card-hover: #f1f5f9;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #94a3b8;
+      --accent-cyan: #0284c7;
+      --accent-cyan-hover: #0369a1;
+      --accent-emerald: #059669;
+      --accent-emerald-light: #10b981;
+      --accent-purple: #7c3aed;
+      --border-color: #e2e8f0;
+      --border-light: rgba(0, 0, 0, 0.06);
+      --header-bg: rgba(248, 250, 252, 0.88);
+      --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+      --tag-bg: rgba(2, 132, 199, 0.08);
+      --tag-text: #0284c7;
+      --badge-green-bg: rgba(5, 150, 105, 0.1);
+      --badge-green-text: #059669;
+      --code-bg: #f1f5f9;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      background-color: var(--header-bg);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .header-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .brand-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--text-primary);
+    }
+
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent-cyan), var(--accent-emerald));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: #ffffff;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .brand-name {
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .nav-link-btn,
+    .theme-toggle-btn,
+    .print-btn {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      color: var(--text-primary);
+      padding: 0.45rem 0.9rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      text-decoration: none;
+    }
+
+    .nav-link-btn:hover,
+    .theme-toggle-btn:hover,
+    .print-btn:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--accent-cyan);
+    }
+
+    .hero-section {
+      background: linear-gradient(180deg, rgba(6, 182, 212, 0.09) 0%, transparent 100%);
+      border-bottom: 1px solid var(--border-color);
+      padding: 3.25rem 1.5rem 2.75rem;
+    }
+
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: var(--badge-green-bg);
+      color: var(--badge-green-text);
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 1rem;
+    }
+
+    .hero-title {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero-subtitle {
+      font-size: 1.08rem;
+      color: var(--text-secondary);
+      max-width: 780px;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .hero-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .hero-meta-item strong {
+      color: var(--text-primary);
+    }
+
+    .hero-meta-item a {
+      color: var(--accent-cyan);
+      text-decoration: none;
+    }
+
+    .hero-meta-item a:hover {
+      text-decoration: underline;
+    }
+
+    .main-layout {
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+      display: grid;
+      grid-template-columns: 270px 1fr;
+      gap: 2.5rem;
+      align-items: start;
+      flex: 1;
+    }
+
+    .toc-sidebar {
+      position: sticky;
+      top: 5.5rem;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 1.25rem;
+    }
+
+    .toc-title {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      font-weight: 700;
+      margin-bottom: 0.85rem;
+    }
+
+    .toc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .toc-link {
+      display: block;
+      padding: 0.4rem 0.65rem;
+      border-radius: 8px;
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    .toc-link:hover,
+    .toc-link.active {
+      background: var(--tag-bg);
+      color: var(--tag-text);
+    }
+
+    .policy-content {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      min-width: 0;
+    }
+
+    .policy-section {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 1.85rem;
+      scroll-margin-top: 5.5rem;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      margin-bottom: 1.1rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .section-number {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .policy-section p {
+      color: var(--text-secondary);
+      margin-bottom: 0.9rem;
+    }
+
+    .policy-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-section ul {
+      margin: 0.75rem 0 1rem 1.35rem;
+      color: var(--text-secondary);
+    }
+
+    .policy-section li {
+      margin-bottom: 0.45rem;
+    }
+
+    .policy-section strong {
+      color: var(--text-primary);
+    }
+
+    .policy-section a {
+      color: var(--accent-cyan);
+      text-decoration: none;
+    }
+
+    .policy-section a:hover {
+      text-decoration: underline;
+    }
+
+    .callout-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--accent-emerald);
+      border-radius: 12px;
+      padding: 1.15rem 1.25rem;
+      margin: 1rem 0;
+    }
+
+    .callout-title {
+      font-weight: 700;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .perm-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .perm-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 1.1rem;
+    }
+
+    .perm-name {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.82rem;
+      background: var(--code-bg);
+      color: var(--tag-text);
+      padding: 0.2rem 0.5rem;
+      border-radius: 6px;
+      display: inline-block;
+      margin-bottom: 0.55rem;
+    }
+
+    .perm-card p {
+      font-size: 0.92rem;
+      margin-bottom: 0;
+    }
+
+    .site-footer {
+      background: var(--bg-secondary);
+      border-top: 1px solid var(--border-color);
+      padding: 2.25rem 1.5rem;
+      text-align: center;
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .footer-text {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      margin-top: 1rem;
+      font-size: 0.88rem;
+    }
+
+    .footer-links a {
+      color: var(--accent-cyan);
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 900px) {
+      .main-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .toc-sidebar {
+        position: static;
+      }
+    }
+
+    @media print {
+      .site-header,
+      .toc-sidebar,
+      .header-actions {
+        display: none !important;
+      }
+
+      .main-layout {
+        grid-template-columns: 1fr;
+        padding: 0;
+      }
+
+      .policy-section {
+        break-inside: avoid;
+        border: 1px solid #ccc;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-container">
+      <a href="/" class="brand-wrapper">
+        <div class="brand-icon">T</div>
+        <span class="brand-name">TextDrive</span>
+      </a>
+      <div class="header-actions">
+        <a href="/" class="nav-link-btn">Home</a>
+        <button id="print-policy" class="print-btn" type="button" title="Print or save as PDF">
+          <span>🖨️</span>
+          <span>Print</span>
+        </button>
+        <button id="theme-toggle" class="theme-toggle-btn" type="button" title="Toggle theme">
+          <span id="theme-icon">☀️</span>
+          <span id="theme-text">Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-section">
+    <div class="hero-inner">
+      <div class="hero-badge">Official Google Play Privacy Policy</div>
+      <h1 class="hero-title">TextDrive Privacy Policy</h1>
+      <p class="hero-subtitle">
+        Transparent disclosures regarding on-device SMS and notification processing, Android system permissions,
+        Google AdMob advertising, Google Firebase diagnostics, and user privacy rights for TextDrive
+        (<code>com.smalltalkapps.textdrive</code>).
+      </p>
+      <div class="hero-meta-bar">
+        <div class="hero-meta-item">
+          <span>📅</span> Last Updated: <strong>December 3, 2026</strong>
+        </div>
+        <div class="hero-meta-item">
+          <span>📱</span> Package: <strong>com.smalltalkapps.textdrive</strong>
+        </div>
+        <div class="hero-meta-item">
+          <span>🏢</span> Developer: <strong>SmallTalk Apps</strong>
+        </div>
+        <div class="hero-meta-item">
+          <span>✉️</span> Contact: <a href="mailto:smalltalkappsandrey@gmail.com">smalltalkappsandrey@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="main-layout">
+    <aside class="toc-sidebar" aria-label="Table of Contents">
+      <div class="toc-title">On This Page</div>
+      <ul class="toc-list">
+        <li><a class="toc-link" href="#overview">1. Overview &amp; Core Principles</a></li>
+        <li><a class="toc-link" href="#messaging-data">2. SMS, Notifications &amp; Contacts</a></li>
+        <li><a class="toc-link" href="#permissions">3. Android Permissions Explained</a></li>
+        <li><a class="toc-link" href="#admob">4. Google AdMob Advertising</a></li>
+        <li><a class="toc-link" href="#firebase">5. Firebase Analytics &amp; Crashlytics</a></li>
+        <li><a class="toc-link" href="#billing">6. In-App Purchases (Play Billing)</a></li>
+        <li><a class="toc-link" href="#retention">7. Data Retention &amp; Deletion</a></li>
+        <li><a class="toc-link" href="#coppa">8. Children's Privacy (COPPA)</a></li>
+        <li><a class="toc-link" href="#gdpr">9. EEA &amp; UK Rights (GDPR)</a></li>
+        <li><a class="toc-link" href="#ccpa">10. California Rights (CCPA/CPRA)</a></li>
+        <li><a class="toc-link" href="#changes">11. Policy Updates</a></li>
+        <li><a class="toc-link" href="#contact">12. Developer Contact</a></li>
+      </ul>
+    </aside>
+
+    <article class="policy-content">
+      <section id="overview" class="policy-section">
+        <div class="section-header">
+          <div class="section-number">1</div>
+          <h2 class="section-title">Overview &amp; Core Principles</h2>
+        </div>
+        <p>
+          <strong>TextDrive</strong> (package ID <code>com.smalltalkapps.textdrive</code>), developed by
+          <strong>SmallTalk Apps</strong>, is a hands-free driving assistant for Android that reads incoming SMS and
+          messaging app notifications aloud using on-device Text-to-Speech (TTS) and sends automated replies when
+          enabled by you.
+        </p>
+        <div class="callout-box">
+          <div class="callout-title"><span>🔒</span> Local-First Message Processing</div>
+          <p>
+            TextDrive processes incoming SMS messages, app notification text, and contact lookups
+            <strong>exclusively on your device</strong>. SmallTalk Apps does <strong>not</strong> upload, store,
+            transmit, or sell your text messages, notification contents, phone numbers, or contact list to any
+            SmallTalk Apps server or third-party data broker.
+          </p>
+        </div>
+      </section>
+
+      <section id="messaging-data" class="policy-section">
+        <div class="section-header">
+          <div class="section-number">2</div>
+          <h2 class="section-title">SMS, Notifications &amp; Contacts Disclosure</h2>
+        </div>
+        <p>
+          To deliver its core hands-free driving safety features, TextDrive requests access to sensitive Android
+          capabilities only when you explicitly enable them:
+        </p>
+        <ul>
+          <li>
+            <strong>Incoming SMS &amp; Automated SMS Replies:</strong> When driving mode is active, TextDrive reads
+            incoming SMS sender and message text locally in memory to speak them aloud and—if you enable SMS
+            auto-reply—sends your configured reply text via Android's <code>SmsManager</code>. Message bodies are never
+            written to remote servers or analytics logs.
+          </li>
+          <li>
+            <strong>Messaging App Notifications (Notification Listener):</strong> With your explicit permission in
+            Android Notification Access settings, TextDrive reads notifications from messaging apps you choose (such as
+            WhatsApp, Telegram, Signal, Messenger, Google Messages, or Viber) strictly to read them aloud and trigger
+            Android's native <code>RemoteInput</code> quick-reply action with your chosen reply message.
+          </li>
+          <li>
+            <strong>Contacts Lookup:</strong> TextDrive reads contact display names locally via Android's
+            <code>ContactsContract</code> solely to announce who sent a message (e.g., "Message from Alex") and to
+            honor your "Reply to contacts only" / "Ignore unknown senders" rules. Your address book is never exported or
+            uploaded.
+          </li>
+        </ul>
+      </section>
+
+      <section id="permissions" class="policy-section">
+        <div class="section-header">
+          <div class="section-number">3</div>
+          <h2 class="section-title">Android System Permissions Explained</h2>
+        </div>
+        <p>Below is a transparent summary of the permissions declared by TextDrive on Google Play:</p>
+        <div class="perm-grid">
+          <div class="perm-card">
+            <span class="perm-name">RECEIVE_SMS &amp; SEND_SMS</span>
+            <p>Reads incoming SMS for voice readout and sends your configured auto-reply while driving mode is on.</p>
+          </div>
+          <div class="perm-card">
+            <span class="perm-name">BIND_NOTIFICATION_LISTENER_SERVICE</span>
+            <p>Reads incoming messaging notifications from user-selected apps and sends quick replies locally.</p>
+          </div>
+          <div class="perm-card">
+            <span class="perm-name">READ_CONTACTS</span>
+            <p>Matches phone numbers to saved contact names locally for voice announcements and reply filtering.</p>
+          </div>
+          <div class="perm-card">
+            <span class="perm-name">BLUETOOTH_CONNECT / SCAN</span>
+            <p>Detects when your phone connects to your car's Bluetooth to automatically start or stop driving mode.</p>
+          </div>
+          <div class="perm-card">
+            <span class="perm-name">READ_PHONE_STATE</span>
+            <p>Detects active phone calls so TextDrive pauses voice readout and never speaks over a live call.</p>
+          </div>
+          <div class="perm-card">
+            <span class="perm-name">FOREGROUND_SERVICE / POST_NOTIFICATIONS</span>
+            <p>Displays a persistent driving-mode status notification so Android keeps hands-free monitoring active.</p>
+          </div>
+          <div class="perm-card">
+            <span class="perm-name">RECEIVE_BOOT_COMPLETED</span>
+            <p>Restores your opted-in Bluetooth auto-activation listener after your device restarts.</p>
+          </div>
+          <div class="perm-card">
+            <span class="perm-name">INTERNET / ACCESS_NETWORK_STATE / AD_ID</span>
+            <p>Used strictly by Google AdMob, Firebase Analytics/Crashlytics, and Google Play Billing.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="admob" class="policy-section">
+        <div class="section-header">
+          <div class="section-number">4</div>
+          <h2 class="section-title">Google AdMob (Advertising Network)</h2>
+        </div>
+        <p>
+          The free tier of TextDrive displays ads served by <strong>Google AdMob</strong>. AdMob may collect your
+          device's Google Advertising ID (<code>AD_ID</code>), coarse IP-based location, and ad interaction metrics to
+          serve and measure ads in accordance with
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
+        </p>
+        <p>
+          Users in the EEA/UK are presented with consent controls, and any user can reset or opt out of personalized
+          advertising in Android Settings under <em>Privacy &gt; Ads</em>, or remove ads entirely via the in-app
+          Premium upgrade.
+        </p>
+      </section>
+
+      <section id="firebase" class="policy-section">
+        <div class="section-header">
+          <div class="section-number">5</div>
+          <h2 class="section-title">Google Firebase (Analytics &amp; Crashlytics)</h2>
+        </div>
+        <p>
+          TextDrive uses <strong>Google Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> to
+          diagnose app crashes, ANRs, and aggregate feature stability across Android OS versions. Crash reports include
+          device model, Android version, and stack traces—<strong>never</strong> your SMS content, notification text,
+          phone numbers, or contacts.
+        </p>
+      </section>
+
+      <section id="billing" class="policy-section">
+        <div class="section-header">
+          <div class="section-number">6</div>
+          <h2 class="section-title">In-App Purchases &amp; Financial Data</h2>
+        </div>
+        <p>
+          Optional upgrades (such as removing ads and unlocking Bluetooth auto-activation) are processed exclusively
+          through <strong>Google Play Billing</strong> (<code>com.android.vending.BILLING</code>). SmallTalk Apps never
+          receives, processes, or stores credit card numbers or billing addresses.
+        </p>
+      </section>
+
+      <section id="retention" class="policy-section">
+        <div class="section-header">
+          <div class="section-number">7</div>
+          <h2 class="section-title">Data Retention, Security &amp; Deletion</h2>
+        </div>
+        <p>
+          Your app preferences (auto-reply message text, selected apps, TTS voice speed, and session reply-once flags)
+          are stored locally in private Android <code>SharedPreferences</code> (<code>MODE_PRIVATE</code>).
+        </p>
+        <ul>
+          <li><strong>Revoking Permissions:</strong> You can disable SMS, Contacts, Bluetooth, or Notification Access at any time in Android Settings.</li>
+          <li><strong>Deleting All Local Data:</strong> Clearing TextDrive's storage in Android Settings or uninstalling the app permanently removes all locally stored preferences.</li>
+          <li><strong>Third-Party Telemetry Deletion:</strong> For inquiries regarding Firebase or AdMob identifiers, contact us at <a href="mailto:smalltalkappsandrey@gmail.com">smalltalkappsandrey@gmail.com</a>.</li>
+        </ul>
+      </section>
+
+      <section id="coppa" class="policy-section">
+        <div class="section-header">
+          <div class="section-number">8</div>
+          <h2 class="section-title">Children's Privacy (COPPA Compliance)</h2>
+        </div>
+        <p>
+          TextDrive is a driving-safety utility intended for licensed drivers and general adult audiences, not children
+          under the age of 13 (or the applicable digital consent age in your jurisdiction). We do not knowingly collect
+          personal information from children.
+        </p>
+      </section>
+
+      <section id="gdpr" class="policy-section">
+        <div class="section-header">
+          <div class="section-number">9</div>
+          <h2 class="section-title">European Economic Area &amp; UK Rights (GDPR)</h2>
+        </div>
+        <p>
+          If you reside in the EEA or UK, you have the right to access, rectify, erase, restrict, or object to the
+          processing of personal data collected by third-party SDKs (Google AdMob / Firebase), and to withdraw consent
+          at any time. Contact <a href="mailto:smalltalkappsandrey@gmail.com">smalltalkappsandrey@gmail.com</a> for
+          assistance.
+        </p>
+      </section>
+
+      <section id="ccpa" class="policy-section">
+        <div class="section-header">
+          <div class="section-number">10</div>
+          <h2 class="section-title">California Privacy Rights (CCPA / CPRA)</h2>
+        </div>
+        <p>
+          SmallTalk Apps does not sell your personal information. California residents may request disclosure or deletion
+          of any diagnostic identifiers held by our third-party service providers by contacting us at
+          <a href="mailto:smalltalkappsandrey@gmail.com">smalltalkappsandrey@gmail.com</a>.
+        </p>
+      </section>
+
+      <section id="changes" class="policy-section">
+        <div class="section-header">
+          <div class="section-number">11</div>
+          <h2 class="section-title">Modifications to This Privacy Policy</h2>
+        </div>
+        <p>
+          We may update this Privacy Policy to reflect new TextDrive features or Google Play policy requirements. Any
+          revisions take effect upon posting to this URL with an updated "Last Updated" date.
+        </p>
+      </section>
+
+      <section id="contact" class="policy-section">
+        <div class="section-header">
+          <div class="section-number">12</div>
+          <h2 class="section-title">Developer Contact Information</h2>
+        </div>
+        <div class="callout-box">
+          <div class="callout-title"><span>📮</span> Contact Details</div>
+          <p>
+            <strong>Developer:</strong> SmallTalk Apps<br>
+            <strong>App:</strong> TextDrive (<code>com.smalltalkapps.textdrive</code>)<br>
+            <strong>Primary Contact Email:</strong> <a href="mailto:smalltalkappsandrey@gmail.com">smalltalkappsandrey@gmail.com</a><br>
+            <strong>TextDrive Web Portal:</strong> <a href="https://textdriveapp.onrender.com/">https://textdriveapp.onrender.com/</a><br>
+            <strong>Developer Portal:</strong> <a href="https://smalltalkapps.art/" target="_blank" rel="noopener">https://smalltalkapps.art/</a>
+          </p>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">TextDrive &mdash; SmallTalk Apps</div>
+      <p class="footer-text">Drive Safe. Save Lives. Local-first hands-free SMS &amp; messaging assistant for Android.</p>
+      <div class="footer-links">
+        <a href="/">TextDrive Home</a>
+        <a href="#overview">Back to Top</a>
+        <a href="mailto:smalltalkappsandrey@gmail.com">Email Support</a>
+        <a href="https://smalltalkapps.art/" target="_blank" rel="noopener">SmallTalk Apps</a>
+      </div>
+      <p class="footer-text" style="margin-top: 1.25rem; font-size: 0.78rem;">
+        &copy; 2026 SmallTalk Apps. All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const themeToggleBtn = document.getElementById('theme-toggle');
+      const themeIcon = document.getElementById('theme-icon');
+      const themeText = document.getElementById('theme-text');
+
+      function getPreferredTheme() {
+        const saved = localStorage.getItem('td_privacy_theme');
+        if (saved) return saved;
+        return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+
+      function applyTheme(theme) {
+        document.documentElement.setAttribute('data-theme', theme);
+        localStorage.setItem('td_privacy_theme', theme);
+        if (theme === 'light') {
+          themeIcon.textContent = '🌙';
+          themeText.textContent = 'Dark';
+        } else {
+          themeIcon.textContent = '☀️';
+          themeText.textContent = 'Light';
+        }
+      }
+
+      applyTheme(getPreferredTheme());
+
+      themeToggleBtn.addEventListener('click', () => {
+        const current = document.documentElement.getAttribute('data-theme');
+        applyTheme(current === 'light' ? 'dark' : 'light');
+      });
+
+      document.getElementById('print-policy').addEventListener('click', () => {
+        window.print();
+      });
+    });
+  </script>
+</body>
+
+</html>
